@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap demo</title>
+  <link rel="stylesheet" type="text/css" href="style.css">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+  <div class="container-fluid text-white py-3" style="background: linear-gradient(90deg,#ff3fd1, #5d08f0);">
+    <div class="container d-flex align-items-center justify-content-between">
+      <div class="d-flex align-items-center">
+        <div class="rounded-circle bg-white text-dark d-flex justify-content-center align-items-center"
+          style="width:55px; height:55px; font-size:22px;">
+          ⭐
+        </div>
+        <div class="ms-3">
+          <h4 class="mb-0 fw-bold">Toy Wonderland</h4>
+          <small>Learn • Play • Grow</small>
+        </div>
+      </div>
+      <section class="navbar">
+      <div class="d-flex gap-3">
+        <button class="btn btn-light rounded-pill"><a href="index.html">🏠 Home</a></button>
+        <button class="btn btn-light rounded-pill"><a href="about.html">✨ About Us</a></button>
+        <button class="btn btn-light rounded-pill"><a href="ourtoys.html">🧸 Our Toys</a></button>
+        <button class="btn btn-light rounded-pill"><a href="subscribe.html">🔔 Subscribe</a></button>
+        <button class="btn btn-light rounded-pill"><a href="contact.html">✉️ Contact</a></button>
+   <button class="btn btn-light rounded-pill"><a href="cart.html"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-cart3 car" viewBox="0 0 16 16">
+  <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .49.598l-1 5a.5.5 0 0 1-.465.401l-9.397.472L4.415 11H13a.5.5 0 0 1 0 1H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l.84 4.479 9.144-.459L13.89 4zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2"/>
+</svg></a></button>
+      <button class="btn btn-danger rounded-pill px-4"><a href="signin.html">🔑 Login</a></button>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="container mt-5 text-center but">
+  <button class="red mb-5 fs-5"> ✉️ Get in Touch</button>
+  <h1>Contact Us</h1>
+  <p>We'd love to hear from you! Drop us a message.</p>
+</section>
+<div class="container py-5">
+  <div class="row g-4">   
+    <div class="col-lg-8">
+      <div class="card border-0 rounded-5 shadow-sm p-4 p-md-5 h-100" style="background-color: #fbfaff;">
+        <h2 class="fw-bold mb-4" style="color: #4b1d8d;">Send us a Message</h2>    
+        <form>
+          <div class="row g-3">
+            <div class="col-md-6 text-start">
+              <label class="small fs-5 mb-1" style="color: #7d3cff;">Your Name</label>
+              <input type="text" class="form-control rounded-4 border-0 shadow-sm py-2" placeholder="John Doe">
+            </div>
+            <div class="col-md-6 text-start">
+              <label class="small fs-5 mb-1" style="color: #7d3cff;">Email Address</label>
+              <input type="email" class="form-control rounded-4 border-0 shadow-sm py-2" placeholder="your@email.com">
+            </div>
+            <div class="col-md-6 text-start">
+              <label class="small fs-5 mb-1" style="color: #7d3cff;">Phone Number</label>
+              <input type="text" class="form-control rounded-4 border-0 shadow-sm py-2" placeholder="+1 (555) 123-4567">
+            </div>
+            <div class="col-md-6 text-start">
+              <label class="small fs-5 mb-1" style="color: #7d3cff;">Subject</label>
+              <input type="text" class="form-control rounded-4 border-0 shadow-sm py-2">
+            </div>
+            <div class="col-12 text-start">
+              <label class="small fs-5 mb-1" style="color: #7d3cff;">Your Message</label>
+              <textarea class="form-control rounded-4 border-0 shadow-sm py-2" rows="5" placeholder="Tell us how we can help you..."></textarea>
+            </div>
+          </div>        
+          <button class="btn w-100 rounded-pill py-3 mt-4 text-white shadow" style="background-color: #7d3cff;">
+            <i class="bi bi-send-fill me-2"></i> Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+    <div class="col-lg-4">   
+      <div class="card border-0 rounded-5 shadow-sm p-4 text-white mb-4" style="background-color: #8a3ffc;">
+        <h5 class="fw-bold mb-4">Contact Information</h5>
+        <div class="d-flex align-items-start mb-3">
+          <div class="bg-white bg-opacity-25 rounded-3 p-2 me-3 text-light"><i class="bi bi-envelope"></i></div>
+          <div><p class="small mb-0 text-light">Email</p><p class="fw-bold mb-0 text-light">support@toywonderland.com</p></div>
+        </div>
+        <div class="d-flex align-items-start mb-3">
+          <div class="bg-white bg-opacity-25 rounded-3 p-2 me-3"><i class="bi bi-telephone"></i></div>
+          <div><p class="small mb-0  text-light">Phone</p><p class="fw-bold mb-0 text-light">+1 (555) 123-4567</p></div>
+        </div>
+        <div class="d-flex align-items-start">
+          <div class="bg-white bg-opacity-25 rounded-3 p-2 me-3"><i class="bi bi-geo-alt"></i></div>
+          <div><p class="small mb-0  text-light">Address</p><p class="fw-bold mb-0 small text-light">123 Learning Street, Fun City, FC 12345</p></div>
+        </div>
+      </div>
+      <div class="card border-0 rounded-5 shadow-sm p-4 bg-white">
+        <h5 class="fw-bold mb-3 text-start" style="color: #4b1d8d;">Follow Us</h5>
+        <div class="row g-2">
+          <div class="col-6">
+            <div class="p-3 rounded-4 border-0 text-center" style="background-color: #f3f0ff;">
+              <p class="small mb-1" style="color: #4b1d8d;">Facebook</p>
+              <i class="bi bi-facebook fs-4 text-primary"></i>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="p-3 rounded-4 border-0 text-center" style="background-color: #f3f0ff;">
+              <p class="small mb-1" style="color: #4b1d8d;">Instagram</p>
+              <i class="bi bi-instagram fs-4 text-danger"></i>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="p-3 rounded-4 border-0 text-center" style="background-color: #f3f0ff;">
+              <p class="small mb-1" style="color: #4b1d8d;">Twitter</p>
+              <i class="bi bi-twitter fs-4 text-info"></i>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="p-3 rounded-4 border-0 text-center" style="background-color: #f3f0ff;">
+              <p class="small mb-1" style="color: #4b1d8d;">YouTube</p>
+              <i class="bi bi-youtube fs-4 text-danger"></i>
+            </div>
+          </div>
+        </div>
+      </div>    
+    </div> </div>
+</div>
+<div class="container py-4 text community">
+      <div class="row g-4">
+        <div class="col-sm-12 col-md-6 col-lg-4">
+          <div class="card h-100 text-center">
+  
+            <div class="card-body">
+          <h1>🎁</h1>
+              <h5 class="card-title text-center">Oreder Support</h5>
+              <p class="card-text text-center">Need help with your order?
+              </p>
+              <a href="#">Track Orders</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-12 col-md-6 col-lg-4">
+          <div class="card h-100 text-center">
+            <div class="card-body">
+              <h1>❓</h1>
+              <h5 class="card-title text-center">FAQs</h5>
+              <p class="card-text text-center">Find quick answers</p>
+                    <a href="#">View FAQs</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-12 col-md-6 col-lg-4">
+          <div class="card h-100 text-center">
+            <div class="card-body">
+       <h1>✉️</h1>
+              <h5 class="card-title text-center">live Chat</h5>
+              <p class="card-text text-center">Chat with our team</p>
+                    <a href="#">Start chat</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <footer class="container text-white py-5 mt-5" style="background: linear-gradient(135deg,#6a00ff,#3b0b95,#21004b);">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-lg-4 col-md-6">
+          <h4 class="fw-bold mb-2">⭐ ToyWonderland
+          </h4>
+          <p class="text-light">
+            Making learning fun for children under <br>12. Quality educational toys
+            that inspire<br> creativity and growth.
+          </p>
+          <div class="d-flex gap-3 fs-4">
+            <i class='bx bxl-facebook-circle'></i>
+            <i class='bx bxl-instagram'></i>
+     <i class='bx bxl-twitter' style='color:white' ></i>
+       <i class='bx bxl-youtube' style='color:white' ></i>
+          </div>
+          <p class="mt-3 text-light">Terms of Service</p>
+       <p class="text-light">Privacy Policy</p>
+       <p class="text-light">Cookie Policy</p>
+        </div>
+        <div class="col-lg-2 col-md-6">
+          <h5 class="fw-semibold mb-3">Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-white text-decoration-none">Home</a></li>
+            <li><a href="#" class="text-white text-decoration-none">About Us</a></li>
+            <li><a href="#" class="text-white text-decoration-none">Our Toys</a></li>
+            <li><a href="#" class="text-white text-decoration-none">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5 class="fw-semibold mb-3">Categories</h5>
+          <ul class="list-unstyled">
+            <li>Building Toys</li>
+            <li>Puzzles</li>
+            <li>Brain Games</li>
+            <li>Educational</li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h5 class="fw-semibold mb-3">Contact Us</h5>
+          <p class="mb-1 text-light"> 📧 support@toywonderland.com
+          </p>
+          <p class="mb-1 text-light">☎ +1 (555) 123-4567
+          </p>
+          <p class="text-light">📍 123 Learning Street, Fun City, <br>FC 12345
+          </p>
+          <h6 class="fw-semibold mt-3">Customer Support</h6>
+          <ul class="list-unstyled">
+            <li>FAQ</li>
+            <li>Shipping Info</li>
+            <li>Returns</li>
+            <li>Privacy Policy</li>
+          </ul>
+        </div>
+      </div>
+      <hr class="border-light mt-4">
+      <div class="text-center small">
+        @ 2026 ToyWonderland. All rights reserved.
+        • Made with ❤️ for kids
+      </div>
+    </div>
+  </footer>
+  </section>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</body>
+</html>
